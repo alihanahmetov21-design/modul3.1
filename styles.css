@@ -1,0 +1,42 @@
+
+   .box-px {
+  width: 200px;
+  height: 100px;
+  background-color: lightblue;
+  
+}
+.container-em {
+  font-size: 20px;
+}
+
+.text-em {
+  font-size: 1.5em;
+}
+
+
+.text-rem {
+  font-size: 2rem;
+}
+
+.box-percent {
+  width: 50%;
+  height: 80px;
+  background-color: lightgray;
+}
+
+/* Цветовые модели */
+
+.hex {
+  background-color: #ffcc00;
+  color: #333333;
+}
+
+.rgb {
+  background-color: rgb(0, 150, 255);
+  color:rgb(100, 255, 100);
+}
+
+.rgba {
+  background-color: rgba(255, 0, 0, 0.2);
+  color: black;
+}
